@@ -1,10 +1,7 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Randy Guzman
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Randy Guzman, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,87 +10,105 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Randy Guzman
+- **Location:** Charlotte, North Carolina, USA (open to remote; no relocation)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | English | Fluent |
+  | Spanish | Fluent |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
-
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **CV language:** English
+- **Status:** Employed — Senior Health Cloud Administrator, Strive Health (07/2022–Present)
+- **LinkedIn headline:** "13x Salesforce Certified Application Architect / Certified SCRUM Product Owner / Wellness Fanatic"
 
 ### Work authorization
-<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
-"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
-Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
-for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
-Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** United States: citizen, no sponsorship needed
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Bachelor's degree in Business Administration and Management** (1995-2000) - Marymount Manhattan College, New York, NY
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Senior Health Cloud Administrator, Clinical Informatics** (07/2022 - Present) - **Strive Health** (Charlotte, NC)
+  - Design and deliver end-to-end Salesforce Health Cloud solutions for complex clinical use cases
+  - Build and maintain declarative automation (Flows, validation rules, approval processes) and custom objects
+  - Administer the Health Cloud org: users, profiles, permission sets, sharing rules, field-level security
+  - Communicate strategy and tradeoffs to audiences from clinical end users to senior executives
+  - Maintain data quality (Data Loader, imports, deduplication); build reports and dashboards
+
+- **Product Owner, Health Cloud, Clinical Informatics** (11/2021 - 06/2022) - **Strive Health** (Charlotte, NC)
+  - Managed complex product backlog, prioritizing work items for maximum value to Health Cloud end users
+  - Partnered with stakeholders to identify actionable initiatives; used Scrum/Agile to adapt delivery
+
+- **Senior Salesforce Analyst** (02/2020 - 11/2021) - **Torrent Consulting** (Charlotte, NC)
+  - Led client engagements; gave strategic and technical advice on business processes
+  - Built, configured and deployed Salesforce functionality; trained end users to increase adoption
+
+- **Medicaid/Long Term Care Case Manager II/III** (11/2014 - 09/2018) - **NC Department of Health and Human Services** (Asheville / Charlotte, NC)
+  - Created a CRM tool to manage 350+ unique cases/year; recognized as "power user / troubleshooter"
+  - Gathered, analyzed and verified records to determine Medicaid/LTC eligibility
+
+- **Sales Professional** (11/2007 - 02/2014) - **Tiffany & Co., New York City Flagship** (New York, NY)
+  - Managed a client book of 250+ clients with average yearly revenue of $2M
+
+- **Earlier roles** (1998–2007): Sales Professional at Barneys New York; Equity Compensation Relationship Associate at UBS; Account Management Intern at Young & Rubicam; Neediest Cases Fund Administration Intern at The New York Times
+
+> **Note:** Employment gap 09/2018–02/2020 was dedicated to earning Salesforce certifications (8+ earned in 2019). This is an asset, not a liability — lead with it when asked.
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Salesforce Health Cloud, Salesforce Administration & Automation (Flows, validation rules, approval processes, custom objects), Salesforce Architecture (Data Architect, Application Architect, Sharing & Visibility Architect)
+- **Secondary:** Agentforce, Marketing Cloud Engagement, Experience Cloud, Platform App Builder, Platform Developer, UX Designer, Product Ownership (CSPO), Scrum/Agile
+- **Domain:** Healthcare / clinical informatics (kidney care / value-based care), government health and human services, CRM and client relationship management, business process analysis
+- **Software:** Salesforce (full platform), Data Loader, Claude Code (AI-assisted Salesforce development — formula creation, test data, Flow validation)
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Salesforce Certified Platform Administrator** - completed January 2019
+- **Salesforce Certified Platform Administrator** - completed February 2019 *(listed twice — confirm)*
+- **Salesforce Certified Platform App Builder** - completed March 2019
+- **Salesforce Certified Agentforce Sales Consultant** - completed June 2019
+- **Salesforce Certified Agentforce Service Consultant** - completed June 2019
+- **Salesforce Certified Experienced Cloud Consultant** - completed September 2019
+- **Salesforce Certified Platform Developer** - completed October 2019
+- **Salesforce Certified Platform Data Architect** - completed November 2019
+- **Salesforce Certified Platform Sharing and Visibility Architect** - completed November 2019
+- **Salesforce Certified Application Architect** - completed November 2019
+- **Salesforce Certified Marketing Cloud Engagement Specialist** - completed June 2020
+- **Salesforce Certified Platform User Experience Designer** - completed April 2024
+- **Salesforce Certified Agentforce Specialist** - completed March 2025
+- **Health Cloud Accredited Professional**
+- **Certified Scrum Product Owner (CSPO)**
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+*(None)*
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+*(None)*
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Consultative relationship-builder** - Relationship-first approach; builds trust before advising; comfortable with clinical users through C-suite
+- **Multi-audience communicator** - Bridges technical and non-technical stakeholders; both Salesforce-fluent and business-fluent
+- **Strengths:** Salesforce platform depth, end-to-end ownership, stakeholder management, end-user adoption, self-directed technical learning
+- **Growth areas:** Live demos and large-group presentations (mildly draining — not a deal-breaker)
+- **Thrives in:** Roles with end-to-end ownership of Salesforce configuration and automation; healthcare-focused organizations; collaborative environments with clinical and operational stakeholders
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Building out Salesforce configurations and automations (Flows, custom objects, permission architecture)
+- Solving complex use cases declaratively — from requirements to deployed solution
+- Clinical informatics and healthcare technology
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Healthcare / health tech (value-based care, clinical informatics, health insurance, hospital systems): e.g., health-focused Salesforce orgs like Strive Health, Evolent Health, Agilon Health, Accolade, Premera, CVS Health, Epic
+- **Internal roles only** — no consulting firms or agencies serving multiple clients across industries
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Consulting companies where you would serve multiple clients across different industries
+- Relocation required
+- Salary below $175,000 USD
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

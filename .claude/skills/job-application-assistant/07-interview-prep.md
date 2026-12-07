@@ -12,30 +12,53 @@ Structure answers as: **Situation** (context), **Task** (your responsibility), *
 
 Keep answers to 1-2 minutes. Be specific. End with what you learned or would do differently.
 
-## Ready-Made STAR Examples
+## STAR Candidates (Complete Manually)
 
-<!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
+### End-to-end Health Cloud solution delivery (Technical delivery + stakeholder management)
+**Source:** CV — Senior Health Cloud Administrator, Strive Health (07/2022–Present)
+**What happened:** Designed and delivered a complete Health Cloud solution for a complex clinical use case, from problem framing and configuration through deployment, rollout, and day-to-day support.
+**Why it matters:** Answers "Tell me about a complex project you delivered end-to-end", "How do you manage competing stakeholder needs?", "Give me an example of a technical solution you owned from start to finish."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+---
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### NC DHHS CRM tool creation (Technical initiative without formal IT background)
+**Source:** CV — Medicaid/Long Term Care Case Manager II/III, NC DHHS (11/2014–09/2018)
+**What happened:** Built a CRM tool from scratch to manage 350+ unique cases per year on the state's platform; became the recognized "power user / troubleshooter" with view/edit all access.
+**Why it matters:** Answers "Tell me about a time you took initiative", "Have you ever built or improved a process?", "How do you handle a high-volume, detail-intensive workload?"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+---
+
+### Product backlog management at Strive Health (Product ownership + Agile delivery)
+**Source:** CV — Product Owner, Health Cloud, Clinical Informatics, Strive Health (11/2021–06/2022)
+**What happened:** Managed a complex Health Cloud product backlog, prioritizing work to deliver maximum value to clinical users while adapting continuously to changing business conditions.
+**Why it matters:** Answers "Tell me about your experience as a Product Owner", "How do you prioritize competing requests?", "Give me an example of delivering value in an Agile environment."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+---
+
+### Tiffany & Co. client book — $2M average yearly revenue (Relationship-building + consultative sales)
+**Source:** CV — Sales Professional, Tiffany & Co., NYC Flagship (11/2007–02/2014)
+**What happened:** Developed and managed a client book of 250+ domestic and international clients, achieving average yearly revenue of $2M and regularly exceeding individual sales goals.
+**Why it matters:** Answers "Tell me about a time you built a long-term relationship with a client or stakeholder", "How do you manage a large portfolio of relationships?", "Give me an example of consistent high performance."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 

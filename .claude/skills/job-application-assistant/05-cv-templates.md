@@ -80,16 +80,16 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Randy}{Guzman}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
+\address{Charlotte, NC, USA}{}{}
+\phone[mobile]{828-774-6205}
+\email{randyrguzman@gmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
-% No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[YOUR_LINKEDIN_URL]}{\nolinkurl{[YOUR_LINKEDIN_URL]}}\\\href{[YOUR_GITHUB_URL]}{\nolinkurl{[YOUR_GITHUB_URL]}}\end{tabular}}
+% No Trailhead profile? Delete its row and the \\ between the two rows.
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://www.linkedin.com/in/randy-guzman-80}{\nolinkurl{https://www.linkedin.com/in/randy-guzman-80}}\\\href{https://www.salesforce.com/trailblazer/rguzman}{\nolinkurl{https://www.salesforce.com/trailblazer/rguzman}}\end{tabular}}
 
 \begin{document}
 \makecvtitle
@@ -150,12 +150,14 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Salesforce Health Cloud / Administration roles:**
+> Salesforce-certified administrator and architect with 4+ years delivering end-to-end Health Cloud solutions for clinical and operational teams. At Strive Health, I design and configure care-team workflows — Flows, permission sets, custom objects — and partner with stakeholders from clinical end users to senior executives to drive adoption and program visibility. I hold 15 Salesforce certifications including Application Architect, Data Architect, and Agentforce Specialist, and I use Claude Code to accelerate formula development, test-data creation, and Flow validation.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Product Owner / Agile delivery roles:**
+> CSPO-certified product owner and Salesforce practitioner with a track record of translating clinical and operational needs into prioritized, delivered functionality. At Strive Health I owned the Health Cloud backlog across two roles — first as Product Owner, then as Senior Administrator — managing stakeholder alignment, sprint priorities, and user adoption through continuous Agile delivery. My background spans Salesforce configuration, end-user training, and executive communication, giving me fluency at both the product strategy and implementation levels.
+
+**For Technical Consulting / Advisory roles:**
+> Senior Salesforce analyst and consultant with experience leading client engagements across healthcare, government, and enterprise CRM. At Torrent Consulting I advised clients on business process design and Salesforce configuration; at Strive Health I brought that same advisory lens inside a high-growth clinical organization. With 15 Salesforce certifications and a consultative, relationship-first working style, I bridge the gap between business requirements and platform capability.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 
