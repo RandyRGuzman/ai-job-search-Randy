@@ -40,6 +40,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
   - Administer the Health Cloud org: users, profiles, permission sets, sharing rules, field-level security
   - Communicate strategy and tradeoffs to audiences from clinical end users to senior executives
   - Maintain data quality (Data Loader, imports, deduplication); build reports and dashboards
+  - Commonly used tools: Confluence, Jira, OmniStudio, Sage Voice Agent, and Sumo Scheduler
 
 - **Product Owner, Health Cloud, Clinical Informatics** (11/2021 - 06/2022) - **Strive Health** (Charlotte, NC)
   - Managed complex product backlog, prioritizing work items for maximum value to Health Cloud end users
@@ -64,15 +65,15 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Primary:** Salesforce Health Cloud, Salesforce Administration & Automation (Flows, validation rules, approval processes, custom objects), Salesforce Architecture (Data Architect, Application Architect, Sharing & Visibility Architect)
 - **Secondary:** Agentforce, Marketing Cloud Engagement, Experience Cloud, Platform App Builder, Platform Developer, UX Designer, Product Ownership (CSPO), Scrum/Agile
 - **Domain:** Healthcare / clinical informatics (kidney care / value-based care), government health and human services, CRM and client relationship management, business process analysis
-- **Software:** Salesforce (full platform), Data Loader, Claude Code (AI-assisted Salesforce development — formula creation, test data, Flow validation)
+- **Software:** Salesforce (full platform), Data Loader, Claude Code (AI-assisted Salesforce development — formula creation, test data, Flow validation, anonymous Apex for data jobs), Confluence, Jira, OmniStudio, Sage Voice Agent, Sumo Scheduler, Microsoft Office
 
 ### Certifications
 - **Salesforce Certified Platform Administrator** - completed January 2019
-- **Salesforce Certified Platform Administrator** - completed February 2019 *(listed twice — confirm)*
+- **Salesforce Certified Platform Administrator II** - completed February 2019
 - **Salesforce Certified Platform App Builder** - completed March 2019
 - **Salesforce Certified Agentforce Sales Consultant** - completed June 2019
 - **Salesforce Certified Agentforce Service Consultant** - completed June 2019
-- **Salesforce Certified Experienced Cloud Consultant** - completed September 2019
+- **Salesforce Certified Experience Cloud Consultant** - completed September 2019
 - **Salesforce Certified Platform Developer** - completed October 2019
 - **Salesforce Certified Platform Data Architect** - completed November 2019
 - **Salesforce Certified Platform Sharing and Visibility Architect** - completed November 2019

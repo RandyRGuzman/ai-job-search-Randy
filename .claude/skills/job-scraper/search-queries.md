@@ -63,6 +63,27 @@ site:freehire.me Salesforce Health Cloud Administrator
 site:linkedin.com/jobs "Administrador Salesforce" salud Spain
 site:infojobs.net Salesforce Health Cloud Administrator España
 site:infojobs.net Arquitecto Salesforce salud
+site:evolent.com/careers Salesforce
+site:evolent.com/careers "Health Cloud"
+site:agilonhealth.com/careers Salesforce
+site:accolade.com/careers Salesforce
+site:premera.com/careers Salesforce
+site:jobs.cvshealth.com Salesforce
+site:jobs.cvshealth.com "Health Cloud"
+site:epic.com/careers Salesforce
+site:coherehealth.com/careers Salesforce
+site:lumeris.com/careers Salesforce
+site:reveleer.com/careers Salesforce
+site:commure.com/careers Salesforce
+site:fabric.inc/careers Salesforce
+site:healthcatalyst.com/careers Salesforce
+site:innovaccer.com/careers Salesforce
+site:bamboohealth.com/careers Salesforce
+site:cadencehealth.com/careers Salesforce
+site:lightbeamhealth.com/careers Salesforce
+site:lumahealth.com/careers Salesforce
+site:centaurihs.com/careers Salesforce
+site:clarifyhealth.com/careers Salesforce
 ```
 
 ### Priority 2: Senior Salesforce Product Owner — Healthcare
@@ -173,3 +194,4 @@ If the user specifies a focus area, select queries from the matching category an
 - "/scrape Health Cloud" -> Priority 1 + Priority 3 queries
 - "/scrape Product Owner" -> Priority 2 queries
 - "/scrape Spain" -> Spanish-language queries from all priorities + Spain-specific site: filters
+- "/scrape broad" -> all 4 priorities

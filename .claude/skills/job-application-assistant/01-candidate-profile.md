@@ -50,6 +50,7 @@ Charlotte, NC
 - Administer the Health Cloud org: users, profiles, permission sets, sharing rules and field-level security protecting patient health information
 - Maintain data quality through imports, deduplication and data maintenance (e.g. Data Loader)
 - Build reports and dashboards that give clinical and operations leaders visibility into care-program performance
+- Commonly used tools: Confluence, Jira, OmniStudio, Sage Voice Agent, and Sumo Scheduler
 
 ### Product Owner, Health Cloud, Clinical Informatics — Strive Health (11/2021–06/2022)
 Charlotte, NC
@@ -81,7 +82,7 @@ New York, NY
 - Account Management Intern — Young & Rubicam (1999)
 - Neediest Cases Fund Administration Intern — The New York Times (1998–1999)
 
-> **Note:** Employment gap 09/2018–02/2020 (~16 months between NC DHHS and Torrent Consulting). Prepare a clear explanation for interviews.
+> **Note:** Employment gap 09/2018–02/2020 was dedicated to earning Salesforce certifications (8+ earned in 2019). This is an asset, not a liability — lead with it when asked.
 
 ## Independent Projects
 *(None listed on CV)*
@@ -91,7 +92,7 @@ New York, NY
 ### Salesforce Platform
 - **Administration:** Users, profiles, permission sets, sharing rules, field-level security, org configuration
 - **Automation:** Flows (record-triggered, screen, scheduled), validation rules, approval processes, formula fields
-- **Development (declarative + AI-assisted):** Platform Developer certified; uses Claude Code for Salesforce formula creation, test data, and Flow validation
+- **Development (declarative + AI-assisted):** Platform Developer certified; uses Claude Code for Salesforce formula creation, test data, Flow validation, and anonymous Apex for data jobs
 - **Data:** Data Loader, imports, deduplication, data quality management
 - **Reporting:** Reports, dashboards, care-program performance analytics
 
@@ -99,7 +100,7 @@ New York, NY
 - **Health Cloud** (primary expertise — clinical informatics, care-team workflows, patient data security)
 - **Agentforce** (Sales Consultant, Service Consultant, Agentforce Specialist certified)
 - **Marketing Cloud Engagement**
-- **Experience Cloud** (Experienced Cloud Consultant certified)
+- **Experience Cloud** (Experience Cloud Consultant certified)
 - **Core Platform** (App Builder, Developer, Data Architect, Application Architect, Sharing & Visibility Architect, UX Designer)
 
 ### Product & Delivery
@@ -118,14 +119,19 @@ New York, NY
 - Salesforce (full platform)
 - Data Loader
 - Claude Code
+- Confluence, Jira (project/documentation tooling)
+- OmniStudio
+- Sage Voice Agent
+- Sumo Scheduler
+- Microsoft Office
 
 ## Certifications
 1. Salesforce Certified Platform Administrator — January 2019
-2. Salesforce Certified Platform Administrator — February 2019 *(listed twice on CV — confirm)*
+2. Salesforce Certified Platform Administrator II — February 2019
 3. Salesforce Certified Platform App Builder — March 2019
 4. Salesforce Certified Agentforce Sales Consultant — June 2019
 5. Salesforce Certified Agentforce Service Consultant — June 2019
-6. Salesforce Certified Experienced Cloud Consultant — September 2019
+6. Salesforce Certified Experience Cloud Consultant — September 2019
 7. Salesforce Certified Platform Developer — October 2019
 8. Salesforce Certified Platform Data Architect — November 2019
 9. Salesforce Certified Platform Sharing and Visibility Architect — November 2019
